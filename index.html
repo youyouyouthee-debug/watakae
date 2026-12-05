@@ -235,6 +235,7 @@
             padding: 20px;
             background: radial-gradient(circle at center, #fcfbf9 0%, #f6f4ee 100%);
         }
+        
 
         .hero h2 {
             font-size: 2.4rem;
@@ -254,6 +255,16 @@
             margin: 0 auto;
             word-break: keep-all;
         }
+
+
+        <!-- 新刊購入バナー（トップ付近） -->
+<div class="interview-banner-container animate-target" style="padding-top: 40px;">
+    <a href="https://www.amazon.co.jp/dp/481505570X" target="_blank" rel="noopener noreferrer" class="interview-banner-link" style="background: linear-gradient(135deg, #8c7b6e 0%, #5a4a3e 100%);">
+        <span class="interview-banner-sub">New Release</span>
+        <h3 class="interview-banner-main">デビュー作『私には帰る“場所”がない』<br>Amazonで好評発売中</h3>
+        <span class="interview-banner-btn">Amazonで購入する ↗</span>
+    </a>
+</div>
 
         /* 2. インダクションセクション */
         .introduction-band {
@@ -757,28 +768,38 @@
             </div>
         </section>
     </div>
-
-    <!-- 3. 出版告知 -->
-    <section class="section-container book-section animate-target" id="publication">
-        <span class="en-title">Upcoming Release</span>
-        <h3>デビュー作のご案内</h3>
-        
-        <div class="book-grid">
-            <div class="book-cover-placeholder">
-                <img src="watakae.jpg" alt="私には帰る場所がない 装丁イメージ">
+<!-- 3. 出版告知 -->
+<section class="section-container book-section animate-target" id="publication">
+    <span class="en-title">Now Available</span>
+    <h3>デビュー作のご案内</h3>
+    
+    <div class="book-grid">
+        <div class="book-cover-placeholder">
+            <img src="watakae.jpg" alt="私には帰る場所がない 装丁イメージ">
+        </div>
+        <div class="book-info">
+            <h3 class="book-title">『私には帰る“場所”がない』</h3>
+            <div class="book-meta">
+                <p>出版社：デザインエッグ社</p>
+                <p>発売日：2026年11月30日</p>
+                <p>ISBN：978-4815055707</p>
             </div>
-            <div class="book-info">
-                <h3 class="book-title">『私には帰る"場所"がない』</h3>
-                <div class="book-meta">
-                    <p>出版社：デザインエッグ社</p>
-                    <p>発売時期：2026年 秋</p>
-                </div>
-                <div class="book-description">
-                    <p>現代を生きる私たちが抱える「根無し草」のような不安と、その先に見つけ出す微かな光を描いたエッセイ集。</p>
-                    <p class="quote-context">ケイト・ミレットが社会に突きつけた「The Personal is Political（個人的なことは政治的なこと）」という問い。家族という最小単位から目を向ければ、そこに立ちはだかるのは、構造的な暴力ではないか。</p>
-                    <p>立ちはだかる困難を打ち破る鍵は、どこにあったのか。それは「人文知」である。フロイトの精神分析、ユングの必然性、シモーヌ・ヴェイユの労働論…時代を超えた思想家たちの言葉が、迷い子の私を光へと導いた。</p>
-                    <p>今、明日が見えずにいる人、かつて絶望を経験したあなたに、一つの道標として本書を提示したい。</p>
-                </div>
+            <div class="book-description">
+                <p>現代を生きる私たちが抱える「根無し草」のような不安と、その先に見つけ出す微かな光を描いたエッセイ集。</p>
+                <!-- （既存の説明文はそのまま） -->
+            </div>
+            
+            <!-- 購入ボタン -->
+            <a href="https://www.amazon.co.jp/dp/481505570X" target="_blank" rel="noopener noreferrer"
+               style="display: inline-block; margin-top: 30px; padding: 14px 36px; background: var(--accent-color); color: #fff; text-decoration: none; border-radius: 4px; letter-spacing: 0.1em; transition: opacity 0.3s;">
+                Amazonで購入する ↗
+            </a>
+        </div>
+    </div>
+    
+    <!-- 試し読みセクション（既存のまま） -->
+    ...
+</section>
             </div>
             <!-- 試し読みセクション -->
 <section class="trial-section" id="trial" style="max-width: 900px; margin: 80px auto; padding: 0 30px;">
